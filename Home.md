@@ -1,0 +1,1 @@
+cert-chain-resolver.py -i www.site.com.pem -o www.site.com.ca.pem
