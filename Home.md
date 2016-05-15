@@ -1,3 +1,4 @@
+* git clone https://github.com/muchlearning/cert-chain-resolver-py.git
 * cert-chain-resolver.py -i www.site.com.pem -o www.site.com.ca.pem
 * https://knowledge.geotrust.com/support/knowledge-base/index?page=content&id=SO9557&actp=LIST
 
