@@ -3,4 +3,4 @@
 
 # Redirects
 * http://serverfault.com/questions/700812/view-the-ssl-certificate-of-a-page-that-immediately-redirects-to-another
-* _
+* openssl s_client -connect foo.example.com:443 < /dev/null | openssl x509 -text
